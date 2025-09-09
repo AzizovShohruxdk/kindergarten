@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <!-- make layout scale on mobile -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>MathCenter - Matematik Kurslar Markazi</title>
+    <title>Poznayka - Kindergarten</title>
     <style>
         /* Responsive baseline */
         *,*::before,*::after{box-sizing:border-box}
@@ -71,12 +71,13 @@
 }
 
 .logo-img {
-    height: 40px;  /* базовый размер логотипа */
-    width: auto;
+    height: 100px !important;  /* !important принудительно применяет размер */
+    width: auto !important;
 }
 
+
 .logo-text {
-    font-size: 20px;
+    font-size: 28px;  /* увеличили с 20px до 28px */
     font-weight: bold;
     color: #333;
 }
@@ -84,14 +85,15 @@
 /* Адаптив */
 @media (max-width: 768px) {
     .header { padding: 10px 15px; }
-    .logo-img { height: 30px; }
-    .logo-text { font-size: 16px; }
+    .logo-img { height: 50px; }  /* увеличено с 30px */
+    .logo-text { font-size: 22px; }  /* увеличено с 16px */
 }
 
 @media (max-width: 480px) {
-    .logo-img { height: 26px; }
-    .logo-text { font-size: 14px; }
+    .logo-img { height: 40px; }  /* увеличено с 26px */
+    .logo-text { font-size: 18px; }  /* увеличено с 14px */
 }
+
 
 
 
@@ -124,17 +126,18 @@
             overflow: hidden;
         }
 
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
-            opacity: 0.1;
-            z-index: -1;
-        }
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0;
+    background: url('https://static.vecteezy.com/system/resources/previews/065/611/306/non_2x/happy-kids-banner-cartoon-cute-smiling-children-group-happy-childhood-with-playing-jumping-kids-and-sun-rainbow-joyful-kids-summer-kid-camps-preschool-background-vector.jpg') 
+                center/cover no-repeat;
+    opacity: 0.25;  /* можно регулировать, чтобы картинка была заметнее */
+    z-index: -1;
+}
 
         .hero-content {
             max-width: 800px;
@@ -614,99 +617,115 @@
 </header>
 <div id="menuOverlay" class="menu-overlay"></div>
 <!-- Main Content -->
-    <div id="mainContent">
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <div class="hero-content">
-                <h1>
-                    <span class="highlight" 
-                          data-uz="YANGI" 
-                          data-ru="НОВЫЕ" 
-                          data-en="NEW">YANGI</span><br>
-                
-                    <span data-uz="BILIMLARNI" 
-                          data-ru="ЗНАНИЯ" 
-                          data-en="KNOWLEDGE">BILIMLARNI</span><br>
-                
-                    <span data-uz="BIZ BILAN" 
-                          data-ru="С НАМИ" 
-                          data-en="WITH US">BIZ BILAN</span><br>
-                
-                    <span class="highlight" 
-                          data-uz="O‘RGANING" 
-                          data-ru="ИЗУЧАЙТЕ" 
-                          data-en="LEARN">O‘RGANING</span>
-                </h1>
-                <p data-uz="Professional o‘qituvchilar bilan birga yuqori natijalarga erishing!" 
-                data-ru="Достигайте высоких результатов вместе с профессиональными преподавателями!" 
-                data-en="Achieve great results with professional teachers!">
-                Professional o‘qituvchilar bilan birga yuqori natijalarga erishing!
-             </p>
-                <a href="#form" class="cta-button" data-uz="Ro'yhatdan o'tish" data-ru="Записаться" data-en="Register Now">Ro'yhatdan o'tish</a>
-            </div>
-        </section>
+<div id="mainContent">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>
+          <span class="highlight" 
+                data-uz="BOLALARGA" 
+                data-ru="ДЕТЯМ" 
+                data-en="FOR KIDS">BOLALARGA</span><br>
+  
+          <span data-uz="QUVNOQ" 
+                data-ru="ВЕСЁЛОЕ" 
+                data-en="FUN">QUVNOQ</span><br>
+  
+          <span data-uz="TA'LIM VA O‘YIN" 
+                data-ru="ОБУЧЕНИЕ И ИГРА" 
+                data-en="LEARNING & PLAY">TA'LIM VA O‘YIN</span><br>
+  
+          <span class="highlight" 
+                data-uz="POZNAJKA BILAN" 
+                data-ru="С ПОЗНАЙКОЙ" 
+                data-en="WITH POZNAJKA">POZNAYKA BILAN</span>
+        </h1>
+  
+        <p 
+          data-uz="Bolajoningiz uchun qulay va xavfsiz muhit, mehribon tarbiyachilar va qiziqarli mashg‘ulotlar!"
+          data-ru="Уютная и безопасная среда, заботливые воспитатели и увлекательные занятия для вашего ребёнка!"
+          data-en="A safe and caring environment, kind teachers and fun activities for your child!">
+          Bolajoningiz uchun qulay va xavfsiz muhit, mehribon tarbiyachilar va qiziqarli mashg‘ulotlar!
+        </p>
+  
+        <a href="#form" class="cta-button" 
+           data-uz="Ro‘yxatdan o‘tish" 
+           data-ru="Записаться" 
+           data-en="Enroll Now">
+           Ro‘yxatdan o‘tish
+        </a>
+      </div>
+    </section>
+  </div>
+  
+<!-- Banner Section -->
+<section class="banners">
+    <div class="container">
+      <div class="banner-slider">
+        
+        <!-- Banner 1 -->
+        <div class="banner banner1 active">
+          <div class="banner-content">
+            <h2 data-uz="Mehribon Tarbiyachilar" 
+                data-ru="Заботливые Воспитатели" 
+                data-en="Caring Teachers">Mehribon Tarbiyachilar</h2>
+            <p data-uz="Bolajonlaringizni mehr va e’tibor bilan kutib oladigan tajribali tarbiyachilar." 
+               data-ru="Опытные воспитатели, которые встречают детей с заботой и вниманием." 
+               data-en="Experienced teachers who welcome children with care and attention.">
+               Bolajonlaringizni mehr va e’tibor bilan kutib oladigan tajribali tarbiyachilar.
+            </p>
+          </div>
+          <div class="banner-image">
+            <img src="https://img.freepik.com/free-photo/group-children-kindergarten-classroom_1303-15512.jpg" alt="Teachers">
+          </div>
+        </div>
+  
+        <!-- Banner 2 -->
+        <div class="banner banner2">
+          <div class="banner-content">
+            <h2 data-uz="O‘yin va Ta’lim" 
+                data-ru="Игра и Обучение" 
+                data-en="Play & Learning">O‘yin va Ta’lim</h2>
+            <p data-uz="Bizda bolalar o‘yin orqali o‘rganadilar – yangi bilimlar quvonch bilan keladi." 
+               data-ru="У нас дети учатся через игру – новые знания приходят с радостью." 
+               data-en="Here kids learn through play – new knowledge comes with joy.">
+               Bizda bolalar o‘yin orqali o‘rganadilar – yangi bilimlar quvonch bilan keladi.
+            </p>
+          </div>
+          <div class="banner-image">
+            <img src="https://img.freepik.com/free-photo/happy-kids-playing-toys_1303-9784.jpg" alt="Play and Learn">
+          </div>
+        </div>
+  
+        <!-- Banner 3 -->
+        <div class="banner banner3">
+          <div class="banner-content">
+            <h2 data-uz="Ijod va San’at" 
+                data-ru="Творчество и Искусство" 
+                data-en="Creativity & Art">Ijod va San’at</h2>
+            <p data-uz="Rasm chizish, qo‘l mehnati va musiqa mashg‘ulotlari orqali ijodiylikni rivojlantiramiz." 
+               data-ru="Мы развиваем творческие способности через рисование, ручной труд и музыку." 
+               data-en="We nurture creativity through drawing, crafts and music.">
+               Rasm chizish, qo‘l mehnati va musiqa mashg‘ulotlari orqali ijodiylikni rivojlantiramiz.
+            </p>
+          </div>
+          <div class="banner-image">
+            <img src="https://img.freepik.com/free-photo/group-children-drawing-class_1303-15513.jpg" alt="Creativity">
+          </div>
+        </div>
+  
+      </div>
+  
+      <div class="banner-nav">
+        <div class="nav-dot active" onclick="showBanner(0)"></div>
+        <div class="nav-dot" onclick="showBanner(1)"></div>
+        <div class="nav-dot" onclick="showBanner(2)"></div>
+      </div>
+    </div>
+  </section>
+  
 
-        <!-- Banner Section -->
-        <section class="banners">
-            <div class="container">
-                <div class="banner-slider">
-                    <!-- Banner 1 -->
-                    <div class="banner banner1 active">
-                        <div class="banner-content">
-                            <h2 data-uz="Tajribali Ustozlar" data-ru="Опытные Преподаватели" data-en="Experienced Teachers">Tajribali Ustozlar</h2>
-                            <p data-uz="10 yildan ortiq tajribaga ega professional matematik o'qituvchilar sizni yuqori natijalarga olib boradi. Har bir talaba uchun individual yondashuv va zamonaviy o'qitish metodlari." 
-                               data-ru="Профессиональные преподаватели математики с более чем 10-летним опытом приведут вас к высоким результатам. Индивидуальный подход к каждому студенту и современные методы обучения." 
-                               data-en="Professional math teachers with over 10 years of experience will lead you to high results. Individual approach to each student and modern teaching methods.">
-                               10 yildan ortiq tajribaga ega professional matematik o'qituvchilar sizni yuqori natijalarga olib boradi. Har bir talaba uchun individual yondashuv va zamonaviy o'qitish metodlari.
-                            </p>
-                        </div>
-                        <div class="banner-image">
-                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Teachers">
-                        </div>
-                    </div>
-
-                    <!-- Banner 2 -->
-                    <div class="banner banner2">
-                        <div class="banner-content">
-                            <h2 data-uz="Yuqori Natijalar" data-ru="Высокие Результаты" data-en="High Results">Yuqori Natijalar</h2>
-                            <p data-uz="Bizning o'quvchilarimiz DTM, olimpiada va xalqaro imtihonlarda ajoyib natijalar qo'lga kiritmoqda. 95% o'quvchilar o'z maqsadlariga erishadi va kutilganidan yuqori ball oladilar." 
-                               data-ru="Наши студенты достигают отличных результатов на ГТТ, олимпиадах и международных экзаменах. 95% студентов достигают своих целей и получают баллы выше ожидаемых." 
-                               data-en="Our students achieve excellent results in state tests, olympiads and international exams. 95% of students achieve their goals and score higher than expected.">
-                               Bizning o'quvchilarimiz DTM, olimpiada va xalqaro imtihonlarda ajoyib natijalar qo'lga kiritmoqda. 95% o'quvchilar o'z maqsadlariga erishadi va kutilganidan yuqori ball oladilar.
-                            </p>
-                        </div>
-                        <div class="banner-image">
-                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Results">
-                        </div>
-                    </div>
-
-                    <!-- Banner 3 -->
-                    <div class="banner banner3">
-                        <div class="banner-content">
-                            <h2 data-uz="Innovatsion O'qitish" data-ru="Инновационное Обучение" data-en="Innovative Teaching">Innovatsion O'qitish</h2>
-                            <p data-uz="Zamonaviy texnologiyalar, interaktiv darslar va amaliy mashg'ulotlar orqali matematikani oson va qiziqarli o'rganasiz. Virtual laboratoriya va online platformalar yordamida bilimlaringizni mustahkamlang." 
-                               data-ru="Изучайте математику легко и интересно через современные технологии, интерактивные уроки и практические занятия. Укрепляйте свои знания с помощью виртуальной лаборатории и онлайн-платформ." 
-                               data-en="Learn mathematics easily and interestingly through modern technologies, interactive lessons and practical classes. Strengthen your knowledge with virtual laboratory and online platforms.">
-                               Zamonaviy texnologiyalar, interaktiv darslar va amaliy mashg'ulotlar orqali matematikani oson va qiziqarli o'rganasiz. Virtual laboratoriya va online platformalar yordamida bilimlaringizni mustahkamlang.
-                            </p>
-                        </div>
-                        <div class="banner-image">
-                            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Innovation">
-                        </div>
-                    </div>
-                </div>
-
-                <div class="banner-nav">
-                    <div class="nav-dot active" onclick="showBanner(0)"></div>
-                    <div class="nav-dot" onclick="showBanner(1)"></div>
-                    <div class="nav-dot" onclick="showBanner(2)"></div>
-                </div>
-            </div>
-        </section>
-
-    </section>   <!-- конец Hero -->
-
-   <!-- Courses Section -->
+<!-- Courses Section -->
 <section class="courses" id="courses" style="padding:80px 20px; background:#f9f9f9; text-align:center;">
     <div class="container" style="max-width:1200px; margin:0 auto;">
       <h2 style="font-size:2.5em; margin-bottom:50px; color:#333;"
@@ -721,89 +740,81 @@
       <div class="swiper mySwiper">
         <div class="swiper-wrapper">
   
-          <!-- Matematika -->
-          <div class="swiper-slide">
-            <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
-              <h3 style="font-size:1.5em; margin-bottom:15px; color:#667eea;"
-                  data-uz="Matematika" data-ru="Математика" data-en="Mathematics">Matematika</h3>
-              <p style="margin-bottom:20px; color:#555;"
-                  data-uz="Bolalar uchun kuchli matematika kurslari"
-                  data-ru="Сильные курсы математики для детей"
-                  data-en="Strong math courses for children">
-                  Bolalar uchun kuchli matematika kurslari
-              </p>
-              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#667eea,#764ba2); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;"
-                  data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
-            </div>
-          </div>
-  
-          <!-- Ingliz tili -->
+          <!-- Creative Art -->
           <div class="swiper-slide">
             <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
               <h3 style="font-size:1.5em; margin-bottom:15px; color:#ff6b6b;"
-                  data-uz="Ingliz tili" data-ru="Английский язык" data-en="English">Ingliz tili</h3>
+                  data-uz="Ijod va San’at" 
+                  data-ru="Творчество и Искусство" 
+                  data-en="Creativity & Art">Ijod va San’at</h3>
               <p style="margin-bottom:20px; color:#555;"
-                  data-uz="Speaking va Grammar kurslari"
-                  data-ru="Курсы Speaking и Grammar"
-                  data-en="Speaking and Grammar courses">
-                  Speaking va Grammar kurslari
+                  data-uz="Rasm chizish, qo‘l mehnati va musiqiy mashg‘ulotlar"
+                  data-ru="Рисование, ручной труд и музыкальные занятия"
+                  data-en="Drawing, crafts and music classes">
+                  Rasm chizish, qo‘l mehnati va musiqiy mashg‘ulotlar
               </p>
               <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#ff6b6b,#ffd93d); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;"
-                  data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
+                 data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
             </div>
           </div>
   
-          <!-- IELTS -->
-          <div class="swiper-slide">
-            <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
-              <h3 style="font-size:1.5em; margin-bottom:15px; color:#3f51b5;">IELTS</h3>
-              <p style="margin-bottom:20px; color:#555;">IELTS ga tayyorgarlik kurslari</p>
-              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#3f51b5,#2196f3); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;">Batafsil</a>
-            </div>
-          </div>
-  
-          <!-- Rus tili -->
+          <!-- Early Learning -->
           <div class="swiper-slide">
             <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
               <h3 style="font-size:1.5em; margin-bottom:15px; color:#4caf50;"
-                  data-uz="Rus tili" data-ru="Русский язык" data-en="Russian">Rus tili</h3>
+                  data-uz="Rivojlantiruvchi O‘yinlar" 
+                  data-ru="Развивающие Игры" 
+                  data-en="Developmental Games">Rivojlantiruvchi O‘yinlar</h3>
               <p style="margin-bottom:20px; color:#555;"
-                  data-uz="Oson va tezkor usullar bilan rus tili"
-                  data-ru="Русский язык простыми и быстрыми методами"
-                  data-en="Russian language with easy and fast methods">
-                  Oson va tezkor usullar bilan rus tili
+                  data-uz="Mantiqiy va ijodiy fikrlashni o‘stiruvchi o‘yinlar"
+                  data-ru="Игры, развивающие логику и креативное мышление"
+                  data-en="Games that develop logic and creativity">
+                  Mantiqiy va ijodiy fikrlashni o‘stiruvchi o‘yinlar
               </p>
-              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#4caf50,#81c784); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;">Batafsil</a>
+              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#4caf50,#81c784); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;"
+                 data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
             </div>
           </div>
   
-          <!-- Arab tili -->
+          <!-- Music & Movement -->
           <div class="swiper-slide">
             <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
-              <h3 style="font-size:1.5em; margin-bottom:15px; color:#009688;">Arab tili</h3>
-              <p style="margin-bottom:20px; color:#555;">Arab tili o‘quv kurslari</p>
-              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#009688,#4db6ac); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;">Batafsil</a>
+              <h3 style="font-size:1.5em; margin-bottom:15px; color:#667eea;"
+                  data-uz="Musiqa va Harakat" 
+                  data-ru="Музыка и Движение" 
+                  data-en="Music & Movement">Musiqa va Harakat</h3>
+              <p style="margin-bottom:20px; color:#555;"
+                  data-uz="Ritmik mashg‘ulotlar, raqs va sport"
+                  data-ru="Ритмические занятия, танцы и спорт"
+                  data-en="Rhythm classes, dance and sport">
+                  Ritmik mashg‘ulotlar, raqs va sport
+              </p>
+              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#667eea,#764ba2); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;"
+                 data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
             </div>
           </div>
   
-          <!-- Pochemuchka -->
+          <!-- Pre-School Preparation -->
           <div class="swiper-slide">
             <div class="course-card" style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.1);">
               <h3 style="font-size:1.5em; margin-bottom:15px; color:#ff9800;"
-                  data-uz="Pochemuchka" data-ru="Почемучка" data-en="Pre-School">Pochemuchka</h3>
+                  data-uz="Pochemuchka" 
+                  data-ru="Почемучка" 
+                  data-en="Pre-School">Pochemuchka</h3>
               <p style="margin-bottom:20px; color:#555;"
                   data-uz="Maktabga tayyorlov kurslari"
                   data-ru="Подготовительные курсы к школе"
                   data-en="Preparatory courses for school">
                   Maktabga tayyorlov kurslari
               </p>
-              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#ff9800,#ffc107); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;">Batafsil</a>
+              <a href="#form" style="display:inline-block; background:linear-gradient(45deg,#ff9800,#ffc107); color:white; padding:10px 25px; border-radius:25px; text-decoration:none;"
+                 data-uz="Batafsil" data-ru="Подробнее" data-en="More">Batafsil</a>
             </div>
           </div>
   
         </div>
   
-        <!-- Навигация -->
+        <!-- Navigation -->
         <div class="swiper-button-next"></div>
         <div class="swiper-button-prev"></div>
         <div class="swiper-pagination"></div>
@@ -814,18 +825,30 @@
   <!-- Swiper JS -->
   <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
   <script>
-    new Swiper(".mySwiper", {
+    const swiper = new Swiper(".mySwiper", {
       slidesPerView: 1,
       spaceBetween: 20,
       loop: true,
-      pagination: { el: ".swiper-pagination", clickable: true },
-      navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+      autoplay: {
+        delay: 4000, // смена слайда каждые 4 секунды
+        disableOnInteraction: false
+      },
+      pagination: { 
+        el: ".swiper-pagination", 
+        clickable: true 
+      },
+      navigation: { 
+        nextEl: ".swiper-button-next", 
+        prevEl: ".swiper-button-prev" 
+      },
       breakpoints: {
         768: { slidesPerView: 2 },
         1024: { slidesPerView: 3 }
       }
     });
   </script>
+  
+  
   
   
 
@@ -869,12 +892,10 @@
                 <option value="" disabled selected>
                   Kursni tanlang
                 </option>
-                <option value="Matematika">Matematika</option>
-                <option value="Ingliz tili">Ingliz tili</option>
-                <option value="IELTS">IELTS</option>
-                <option value="Rus tili">Rus tili</option>
-                <option value="Arab tili">Arab tili</option>
                 <option value="Pochemuchka">Pochemuchka</option>
+                <option value="Ijod va San’at">Ijod va San’at</option>
+                <option value="Rivojlantiruvchi O‘yinlar">Rivojlantiruvchi O‘yinlar</option>
+                <option value="Musiqa va Harakat">Musiqa va Harakat</option>
               </select>
         </div>
   
@@ -907,33 +928,39 @@
   </script>
   
 
-    <!-- Thank You Page 7777-->
-    <div class="thank-you-page" id="thankYouPage">
-        <div class="thank-you-content">
-            <h1 data-uz="Bepul Dars Uchun Vaucheringiz" data-ru="Ваш Ваучер на Бесплатный Урок" data-en="Your Free Lesson Voucher">Bepul Dars Uchun Vaucheringiz</h1>
-            
-            <div class="voucher">
-                <h3 data-uz="🎓 MATEMATIK KURSLAR VAUCHERI 🎓" data-ru="🎓 ВАУЧЕР МАТЕМАТИЧЕСКИХ КУРСОВ 🎓" data-en="🎓 MATHEMATICS COURSES VOUCHER 🎓">🎓 MATEMATIK KURSLAR VAUCHERI 🎓</h3>
-                <div class="voucher-code" id="voucherCode">MATH2024-001</div>
-                <p data-uz="Ushbu voucher bilan bepul darsda ishtirok etishingiz mumkin!" 
-                   data-ru="С этим ваучером вы можете участвовать в бесплатном уроке!" 
-                   data-en="With this voucher you can participate in a free lesson!">
-                   Ushbu voucher bilan bepul darsda ishtirok etishingiz mumkin!
-                </p>
-            </div>
-
-            <h3 data-uz="Oxirgi Qadam Qoldi!" data-ru="Остался Последний Шаг!" data-en="One Last Step!">Oxirgi Qadam Qoldi!</h3>
-            <p data-uz="Bizni kuzatib borish uchun Telegram kanalimizga obuna bo'ling" 
-               data-ru="Подпишитесь на наш Telegram канал, чтобы следить за нами" 
-               data-en="Subscribe to our Telegram channel to follow us">
-               Bizni kuzatib borish uchun Telegram kanalimizga obuna bo'ling
+  <div class="thank-you-page" id="thankYouPage">
+    <div class="thank-you-content">
+        <h1 data-uz="Bepul Dars Uchun Vaucheringiz" data-ru="Ваш Ваучер на Бесплатный Урок" data-en="Your Free Lesson Voucher">
+            Bepul Dars Uchun Vaucheringiz
+        </h1>
+        
+        <div class="voucher">
+            <h3 data-uz="🎓 POZNAYKA KINDERGARTEN VAUCHERI 🎓" data-ru="🎓 ВАУЧЕР ДЕТСКОГО САДА POZNAYKA 🎓" data-en="🎓 POZNAYKA KINDERGARTEN VOUCHER 🎓">
+                🎓 POZNAYKA KINDERGARTEN VAUCHERI 🎓
+            </h3>
+            <div class="voucher-code" id="voucherCode">KINDER2025-001</div>
+            <p data-uz="Ushbu voucher bilan bepul darsda ishtirok etishingiz mumkin!" 
+               data-ru="С этим ваучером вы можете участвовать в бесплатном уроке!" 
+               data-en="With this voucher you can participate in a free lesson!">
+               Ushbu voucher bilan bepul darsda ishtirok etishingiz mumkin!
             </p>
-            
-            <a href="https://t.me/mathcenter_uz" class="telegram-btn" target="_blank">
-                <span data-uz="📱 Kanalga Qo'shilish" data-ru="📱 Присоединиться к Каналу" data-en="📱 Join Channel">📱 Kanalga Qo'shilish</span>
-            </a>
         </div>
+
+        <h3 data-uz="Oxirgi Qadam Qoldi!" data-ru="Остался Последний Шаг!" data-en="One Last Step!">Oxirgi Qadam Qoldi!</h3>
+        <p data-uz="Bizni kuzatib borish uchun Telegram kanalimizga obuna bo'ling" 
+           data-ru="Подпишитесь на наш Telegram канал, чтобы следить за нами" 
+           data-en="Subscribe to our Telegram channel to follow us">
+           Bizni kuzatib borish uchun Telegram kanalimizga obuna bo'ling
+        </p>
+        
+        <a href="https://t.me/mathcenter_uz" class="telegram-btn" target="_blank">
+            <span data-uz="📱 Kanalga Qo'shilish" data-ru="📱 Присоединиться к Каналу" data-en="📱 Join Channel">
+                📱 Kanalga Qo'shilish
+            </span>
+        </a>
     </div>
+</div>
+
 
     <script>
         let currentLang = 'uz';
