@@ -914,19 +914,6 @@
           <input type="number" class="form-input" id="ageInput" placeholder="Yoshingiz" min="5" max="100" required>
         </div>
   
-        <!-- 🔽 Новое поле выбора курса -->
-        <div class="form-group">
-            <select id="courseSelect" class="form-input" required>
-                <option value="" disabled selected>
-                  Kursni tanlang
-                </option>
-                <option value="Pochemuchka">Pochemuchka</option>
-                <option value="Ijod va San’at">Ijod va San’at</option>
-                <option value="Rivojlantiruvchi O‘yinlar">Rivojlantiruvchi O‘yinlar</option>
-                <option value="Musiqa va Harakat">Musiqa va Harakat</option>
-              </select>
-        </div>
-  
         <button type="submit" class="submit-btn" id="submitBtn">
           <span data-uz="Vaucherni Olish" 
                 data-ru="Получить Ваучер" 
@@ -1076,14 +1063,12 @@
     const nameInput = document.getElementById('nameInput');
     const phoneInput = document.getElementById('phoneInput');
     const ageInput = document.getElementById('ageInput');
-    const courseSelect = document.getElementById('courseSelect');
     const submitBtn = document.getElementById('submitBtn');
 
     const studentData = {
         name: nameInput.value,
         phone: phoneInput.value,
         age: ageInput.value,
-        course: courseSelect.value
     };
 
     const originalText = submitBtn.innerHTML;
